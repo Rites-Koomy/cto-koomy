@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-01-28T00:00:00Z",
+  "total_files_copied": 82,
+  "source_directories_scanned": [
+    "docs/",
+    "docs/_daily/2026/01/",
+    "docs/proofs/firebase-only-final/",
+    "docs/contracts/",
+    "docs/database/",
+    "docs/architecture/",
+    "docs/audit/",
+    "docs/rapports/",
+    "docs/reports/",
+    "docs/audits/",
+    "docs/db/"
+  ],
+  "destination_directories": {
+    "contracts": 7,
+    "database": 13,
+    "infra": 6,
+    "auth_identity": 11,
+    "api": 0,
+    "ui": 4,
+    "reports": 28,
+    "audits": 12,
+    "decisions": 0,
+    "misc": 0
+  },
+  "critical_files": [
+    "docs/database/patch_step0_create_base_tables.sql",
+    "docs/database/prod_v2_schema_patch__MIGRATION.sql",
+    "docs/database/prod_v2_schema_expected_from_code__REPORT.md",
+    "docs/auth_identity/CONTRAT_IDENTITE_ONBOARDING_2026-01.md",
+    "docs/auth_identity/RAPPORT_FINAL_FIREBASE_ONLY.md",
+    "docs/contracts/capabilities_inventory__SPEC.md",
+    "docs/contracts/plan_limits__SPEC.md"
+  ],
+  "integrity": {
+    "method": "file_count_validation",
+    "validation_command": "find koomy_cto_memory -type f | wc -l"
+  }
+}
